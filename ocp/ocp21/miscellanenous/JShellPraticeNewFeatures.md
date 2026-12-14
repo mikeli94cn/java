@@ -91,11 +91,15 @@ nums
 
 # 🎯 Collection Skills to Practice
 
-✅ List vs Set vs Map
-✅ mutable vs immutable
-✅ sorting
-✅ iteration
-✅ generics
+## ✅ List vs Set vs Map
+
+## ✅ mutable vs immutable
+
+## ✅ sorting
+
+## ✅ iteration
+
+## ✅ generics
 
 ---
 
@@ -170,12 +174,17 @@ List.of("apple", "ape", "banana")
 
 # 🎯 Stream Skills to Practice
 
-✅ map
-✅ filter
-✅ reduce
-✅ collect
-✅ grouping
-✅ sorting
+## ✅ map
+
+## ✅ filter
+
+## ✅ reduce
+
+## ✅ collect
+
+## ✅ grouping
+
+## ✅ sorting
 
 ---
 
@@ -230,11 +239,15 @@ names
 
 # 🎯 Lambda Skills
 
-✅ Function
-✅ Predicate
-✅ Consumer
-✅ Supplier
-✅ Comparator
+## ✅ Function
+
+## ✅ Predicate
+
+## ✅ Consumer
+
+## ✅ Supplier
+
+## ✅ Comparator
 
 ---
 
@@ -286,9 +299,11 @@ Person[name=Mike, age=20]
 
 # 🎯 Record Skills
 
-✅ immutable data
-✅ auto-generated methods
-✅ concise models
+## ✅ immutable data
+
+## ✅ auto-generated methods
+
+## ✅ concise models
 
 ---
 
@@ -347,9 +362,11 @@ if (obj instanceof Point(int x, int y)) {
 
 # 🎯 Pattern Matching Skills
 
-✅ cleaner casting
-✅ type-safe switch
-✅ record destructuring
+## ✅ cleaner casting
+
+## ✅ type-safe switch
+
+## ✅ record destructuring
 
 ---
 
@@ -415,10 +432,13 @@ try (var executor =
 
 # 🎯 Virtual Thread Skills
 
-✅ lightweight concurrency
-✅ executors
-✅ blocking simplicity
-✅ thread-per-request model
+## ✅ lightweight concurrency
+
+## ✅ executors
+
+## ✅ blocking simplicity
+
+## ✅ thread-per-request model
 
 ---
 
@@ -496,12 +516,17 @@ Duration.between(
 
 # 🎯 Date/Time Skills
 
-✅ LocalDate
-✅ LocalTime
-✅ LocalDateTime
-✅ formatting
-✅ parsing
-✅ Duration/Period
+## ✅ LocalDate
+
+## ✅ LocalTime
+
+## ✅ LocalDateTime
+
+## ✅ formatting
+
+## ✅ parsing
+
+## ✅ Duration/Period
 
 ---
 
@@ -576,7 +601,7 @@ Spend:
 20–30 minutes/day
 ```
 
-in JShell.
+In JShell.
 
 Practice:
 
@@ -594,12 +619,17 @@ Small daily practice works VERY well.
 
 Try building mini problems:
 
-✅ word counter
-✅ CSV parser
-✅ employee filtering
-✅ concurrent downloader simulation
-✅ task scheduler
-✅ date calculator
+## ✅ word counter
+
+## ✅ CSV parser
+
+## ✅ employee filtering
+
+## ✅ concurrent downloader simulation
+
+## ✅ task scheduler
+
+## ✅ date calculator
 
 ---
 

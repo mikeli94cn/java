@@ -44,7 +44,7 @@ FROM users
 WHERE id = #{id}
 ```
 
-and tell MyBatis:
+And tell MyBatis:
 
 ```text
 SQL result
@@ -99,7 +99,7 @@ FROM users
 WHERE id = 1;
 ```
 
-and maps the result:
+And maps the result:
 
 ```text
 SQL result
@@ -249,7 +249,7 @@ ResultSet
 manually map columns
 ```
 
-versus:
+Versus:
 
 ```text
 MyBatis
@@ -300,7 +300,7 @@ You primarily control the SQL:
 User user = userMapper.findById(1L);
 ```
 
-with:
+With:
 
 ```sql
 SELECT id, name, age
@@ -534,7 +534,7 @@ Spring Boot
 MyBatis
 ```
 
-or:
+Or:
 
 ```text
 Spring Boot
@@ -590,7 +590,7 @@ SQL
 Database
 ```
 
-versus:
+Versus:
 
 ```text
 MyBatis

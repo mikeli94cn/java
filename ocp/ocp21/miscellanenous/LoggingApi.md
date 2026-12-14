@@ -36,7 +36,7 @@ logger.info("Debug info");
 
 ### 1. Logger
 
-Main entry point
+## Main entry point
 
 ```java
 Logger logger = Logger.getLogger(MyClass.class.getName());
@@ -60,7 +60,7 @@ Logger logger = Logger.getLogger(MyClass.class.getName());
 
 ### 3. Handlers
 
-Decide **where logs go**
+## Decide **where logs go**
 
 Examples:
 
@@ -71,7 +71,7 @@ Examples:
 
 ### 4. Formatters
 
-Control **log output format**
+## Control **log output format**
 
 ---
 
@@ -322,4 +322,4 @@ I can go deeper into:
 * Async logging & performance
 * Structured logging (JSON logs)
 
-Just tell me 👍
+## Just tell me 👍

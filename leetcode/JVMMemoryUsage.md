@@ -6,7 +6,7 @@ Java provides:
 Runtime.getRuntime()
 ```
 
-which gives information about JVM memory.
+Which gives information about JVM memory.
 
 ---
 
@@ -107,7 +107,7 @@ However:
 System.gc();
 ```
 
-is only a **request**. JVM may ignore it.
+Is only a **request**. JVM may ignore it.
 
 ---
 
@@ -167,7 +167,7 @@ System.out.println(
 );
 ```
 
-is enough.
+Is enough.
 
 ---
 
@@ -180,7 +180,7 @@ Use:
 * **JConsole**
 * **JFR (Java Flight Recorder)**
 
-because they show:
+Because they show:
 
 * heap usage
 * GC activity

@@ -1,4 +1,4 @@
-Yes — I assume you mean the **Java SSH stack: Struts + Spring + Hibernate**.
+I assume you mean the **Java SSH stack: Struts + Spring + Hibernate**.
 
 The important answer is:
 

@@ -1,4 +1,5 @@
 ## Exam Sections
+
 The exam is made of the following sections below.
 ```
 Section 1-1 – Container, Dependency, and IOC
@@ -15,7 +16,9 @@ Section 1-11 – Spring Boot Actuator
 Section 1-12 – Spring Boot Testing
 ```
 ## Sections Included in this Exam
+
 ### Section 1-1 – Container, Dependency and IOC
+
 * What is dependency injection and what are the advantages of using it?
 * What is an interface and what are the advantages of making use of them in Java?
 * What is an ApplicationContext?
@@ -44,7 +47,9 @@ Section 1-12 – Spring Boot Testing
 * Where can properties in the environment come from – there are many sources for properties – check the documentation if not sure. Spring Boot adds even more.
 * What can you reference using SpEL?
 * What is the difference between $ and # in @Value expressions?
+
 ## Section 1-2 – Aspect-Oriented Programming (AOP)
+
 * What is the concept of AOP? Which problem does it solve? What is a cross cutting concern?
 * What is a pointcut, a join point, an advice, an aspect, weaving? How does Spring solve (implement) a cross cutting concern?
 * Which are the limitations of the two proxy-types?
@@ -52,7 +57,9 @@ Section 1-12 – Spring Boot Testing
 * If shown pointcut expressions, would you understand them?
 * What is the JoinPoint argument used for?
 * What is a ProceedingJoinPoint? Which advice type is it used with?
+
 ## Section 1-3 – Data Management: JDBC, Transactions
+
 * What is the difference between checked and unchecked exceptions?
 * How do you configure a DataSource in Spring?
 * What is the Template design pattern and what is the JDBC template?
@@ -74,13 +81,17 @@ Section 1-12 – Spring Boot Testing
 * Are you able to participate in a given transaction in Spring while working with JPA?
 * Which PlatformTransactionManager(s) can you use with JPA?
 * What do you have to configure to use JPA with Spring? How does Spring Boot make this easier?
+
 ## Section 1-4 – Spring Data JPA
+
 * What is a Spring Data Repository interface?
 * How do you define a Spring Data Repository interface? Why is it an interface not a class?
 * What is the naming convention for finder methods in a Spring Data Repository interface?
 * How are Spring Data repositories implemented by Spring at runtime?
 * What is @Query used for?
+
 ## Section 1-5 – Spring MVC Basics
+
 * What is the @Controller annotation used for?
 * How is an incoming request mapped to a controller and mapped to a method?
 * What is the difference between @RequestMapping and @GetMapping?
@@ -88,7 +99,9 @@ Section 1-12 – Spring Boot Testing
 * What are the differences between @RequestParam and @PathVariable?
 * What are the ready-to-use argument types you can use in a controller method?
 * What are some of the valid return types of a controller method?
+
 ### Section 6 – Spring MVC REST
+
 * What does REST stand for?
 * What is a resource?
 * Is REST secure? What can you do to secure it?
@@ -104,7 +117,9 @@ Section 1-12 – Spring Boot Testing
 * If you saw example Controller code, would you understand what it is doing? Could you tell if it was annotated correctly?
 * What Spring Boot starter would you use for a Spring REST application?
 * If you saw an example using RestTemplate, would you understand what it is doing?
+
 ### Section 1-7 – Security
+
 * What are authentication and authorization? Which must come first?
 * Is security a cross cutting concern? How is it implemented internally?
 * What is the delegating filter proxy?
@@ -117,7 +132,9 @@ Section 1-12 – Spring Boot Testing
 * What do @PreAuthorized and @RolesAllowed do? What is the difference between them?
 * How are these annotations implemented?
 * In which security annotation, are you allowed to use SpEL?
+
 ### Section 8 – Testing
+
 * What type of tests typically use Spring?
 * How can you create a shared application context in a JUnit integration test?
 * When and where do you use @Transactional in testing?
@@ -125,12 +142,14 @@ Section 1-12 – Spring Boot Testing
 * How is @ContextConfiguration used?
 * How does Spring Boot simplify writing tests?
 * What does @SpringBootTest do? How does it interact with @SpringBootApplication and @SpringBootConfiguration?
+
 ### Section 1-9 – Spring Boot Basics
+
 * What is Spring Boot?
 * What are the advantages of using Spring Boot?
 * What things affect what Spring Boot sets up?
 * What is a Spring Boot starter? Why is it useful?
-* Spring Boot supports both properties and YML files. Would you recognize and understand them if you saw them?
+* **Spring Boot supports both properties and YML files.** Would you recognize and understand them if you saw them?
 * Can you control logging with Spring Boot? How?
 * Where does Spring Boot look for application.properties file by default?
 * How do you define profile specific property files?
@@ -139,7 +158,9 @@ Section 1-12 – Spring Boot Testing
 * How do you configure default schema and initial data?
 * What is a fat jar? How is it different from the original jar?
 * What embedded containers does Spring Boot support?
+
 ### Section 1-10 – Spring Boot Auto Configuration
+
 * How does Spring Boot know what to configure?
 * What does @EnableAutoConfiguration do?
 * What does @SpringBootApplication do?
@@ -148,7 +169,9 @@ Section 1-12 – Spring Boot Testing
 * What is spring.factories file for?
 * How do you customize Spring Boot auto configuration?
 * What are the examples of @Conditional annotations? How are they used?
+
 ### Section 1-11 – Spring Boot Actuator
+
 * What value does Spring Boot Actuator provide?
 * What are the two protocols you can use to access actuator endpoints?
 * What are the actuator endpoints that are provided out of the box?
@@ -163,7 +186,9 @@ Section 1-12 – Spring Boot Testing
 * What are the Health Indicator statuses that are provided out of the box?
 * How do you change the Health Indicator status severity order?
 * Why do you want to leverage 3rd-party external monitoring system?
+
 ### Section 1-12 – Spring Boot Testing
+
 * When do you want to use @SpringBootTest annotation?
 * What does @SpringBootTest auto-configure?
 * What dependencies does spring-boot-starter-test brings to the classpath?

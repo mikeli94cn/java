@@ -193,7 +193,7 @@ Frameworks like:
 * Hibernate
 * Jackson
 
-use reflection:
+Use reflection:
 
 ```java id="3c3z9s"
 field.setAccessible(true)
@@ -531,11 +531,15 @@ B requires A
 
 # 2️⃣4️⃣ Best Practices
 
-✅ Export only public API packages
-✅ Keep internals hidden
-✅ Use `opens` only when needed
-✅ Use services for plugin architecture
-✅ Avoid giant “god modules”
+## ✅ Export only public API packages
+
+## ✅ Keep internals hidden
+
+## ✅ Use `opens` only when needed
+
+## ✅ Use services for plugin architecture
+
+## ✅ Avoid giant “god modules”
 
 ---
 

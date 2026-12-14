@@ -661,7 +661,7 @@ System.out.println(sb);
 
 # 22. Wrapper Classes
 
-Primitive → Object
+## Primitive → Object
 
 | Primitive | Wrapper |
 | --------- | ------- |
@@ -827,7 +827,7 @@ q.poll();
 
 # 26. Lambda Expression
 
-Java 8+
+## Java 8+
 
 ```java
 (a,b)->a+b
@@ -869,7 +869,7 @@ Common operations:
 
 # 28. Date and Time API
 
-Java 8+
+## Java 8+
 
 ```java
 LocalDate date =

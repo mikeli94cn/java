@@ -93,7 +93,7 @@ A **Channel** represents a connection to:
 * Socket
 * Network
 
-👉 It moves data **between Buffer and external source**
+## 👉 It moves data **between Buffer and external source**
 
 ---
 
@@ -151,7 +151,7 @@ public class ChannelExample {
 channel.transferTo(0, channel.size(), targetChannel);
 ```
 
-👉 Data transferred directly by OS (no user-space copy)
+## 👉 Data transferred directly by OS (no user-space copy)
 
 ---
 
@@ -161,7 +161,7 @@ channel.transferTo(0, channel.size(), targetChannel);
 
 A **Selector** allows **one thread** to manage **multiple channels**.
 
-👉 This is the foundation of **non-blocking I/O**
+## 👉 This is the foundation of **non-blocking I/O**
 
 ---
 
@@ -332,7 +332,7 @@ Clients → Channels → Selector → Single Thread
 
 ### ❌ Forgetting `flip()`
 
-→ buffer won’t read correctly
+## → buffer won’t read correctly
 
 ### ❌ Not clearing selected keys
 
@@ -356,8 +356,9 @@ keys.clear(); // important
 
 # ✅ Final Insight
 
-👉 **Stream I/O (java.io)** = simple, blocking, sequential
-👉 **NIO** = buffer-based, non-blocking, scalable
+## 👉 **Stream I/O (java.io)** = simple, blocking, sequential
+
+## 👉 **NIO** = buffer-based, non-blocking, scalable
 
 ---
 

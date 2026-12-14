@@ -1,4 +1,5 @@
 ## design pattern
+
 If you aren't an experienced object-oriented designer, then start with the simplest and most common patterns:
 
 - Abstract Factory (page 87)

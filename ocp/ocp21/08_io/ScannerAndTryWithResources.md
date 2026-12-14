@@ -1,13 +1,14 @@
 # is it necessary to warp Scanner class in try-with-resources block?
 
-Yes, it is highly recommended and considered a best practice to wrap the Java Scanner class in a try-with-resources block—but only when the Scanner is reading from a file, network stream, or database connection.
+It is highly recommended and considered a best practice to wrap the Java Scanner class in a try-with-resources block—but only when the Scanner is reading from a file, network stream, or database connection.
 
 If your Scanner is reading directly from the standard input console (System.in), wrapping it in a try-with-resources block is actually discouraged and can introduce bugs into your application.
 
 Here is exactly why, when to use it, and when to avoid it.
 
 ## 🟢 Scenario 1: Reading Files or Streams (Always Use Try-With-Resources)
-When a Scanner opens a external system resource (like a File, FileInputStream, or a web socket), it opens a file descriptor or network handle. 
+
+When a Scanner opens a external system resource (like a File, FileInputStream, or a web socket), it opens a file descriptor or network handle.
 
 If you do not close it, you cause a resource leak.
 
@@ -24,11 +25,12 @@ try (Scanner scanner = new Scanner(new File("data.txt"))) {
 ```
 
 ## 🔴 Scenario 2: Reading Console Input via System.in (Do NOT Use It)
-If you wrap a System.in scanner inside a try-with-resources block, Java will automatically close the scanner when the block finishes. 
+
+If you wrap a System.in scanner inside a try-with-resources block, Java will automatically close the scanner when the block finishes.
 
 However, closing a Scanner also automatically closes its underlying stream.
 
-Closing System.in shuts down your application's connection to the console input entirely. 
+Closing System.in shuts down your application's connection to the console input entirely.
 
 Because System.in cannot be reopened during a single program lifecycle, any subsequent attempts to read user input anywhere else in your app will crash with a NoSuchElementException.
 ```java
@@ -51,6 +53,4 @@ String age = secondScanner.nextLine(); // 🔥 Throws java.util.NoSuchElementExc
 | System.in | No (Avoid) | Closing it destroys the global terminal input stream for your entire app run. |
 | "Just a literal string" | No (Optional) | Reading data directly out of standard memory strings doesn't hold system assets hostage. |
 
-
 Are you currently writing a program to read text data from an external file, or are you building an interactive command-line app that accepts user inputs?
-

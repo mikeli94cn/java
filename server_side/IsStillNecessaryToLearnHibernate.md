@@ -1,4 +1,4 @@
-Yes, **you should still learn Hibernate**, but you should learn it in the right place in the modern Spring ecosystem.
+**you should still learn Hibernate**, but you should learn it in the right place in the modern Spring ecosystem.
 
 The key point is:
 
@@ -216,7 +216,7 @@ Java Object
  Database
 ```
 
-versus:
+Versus:
 
 ```text
 MyBatis
@@ -315,7 +315,7 @@ public class Product {
 }
 ```
 
-and:
+And:
 
 ```java
 public interface ProductRepository

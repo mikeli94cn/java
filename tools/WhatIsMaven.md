@@ -663,7 +663,7 @@ Jackson JSON
 Logging
 ```
 
-automatically.
+Automatically.
 
 ---
 
@@ -1212,7 +1212,7 @@ SDKMAN! can also install and manage multiple JDK versions.
 
 Official documentation:
 
-[SDKMAN!](https://sdkman.io?utm_source=chatgpt.com)
+[SDKMAN!](https://sdkman.io)
 
 For your current development environment, **APT is sufficient**. You do not need SDKMAN! unless you want to manage multiple Maven versions.
 
@@ -1310,7 +1310,7 @@ It does not necessarily mirror every other repository your project may use.
 
 Official Maven configuration reference:
 
-[Apache Maven Settings Reference](https://maven.apache.org/settings.html?utm_source=chatgpt.com)
+[Apache Maven Settings Reference](https://maven.apache.org/settings.html)
 
 ---
 
@@ -1348,7 +1348,3 @@ mvn -version
 **One final point:** Maven is not a replacement for Java or IntelliJ IDEA. Java provides the language and runtime, IntelliJ IDEA provides the development environment, and Maven manages dependencies and automates building and testing your project.
 
 You now have the essential tools for developing Java backend applications on Ubuntu.
-
-
-
-

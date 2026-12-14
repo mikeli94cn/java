@@ -2,9 +2,9 @@
 
 Packaging and deployment are about turning your Java source code into something that can be:
 
-* executed,
-* distributed,
-* installed,
+* executed
+* distributed
+* installed
 * or run on servers/cloud platforms.
 
 A typical flow is:
@@ -53,7 +53,7 @@ java Hello
 
 # 2️⃣ What is a JAR File?
 
-JAR = Java ARchive
+## JAR = Java ARchive
 
 A `.jar` file packages:
 
@@ -61,7 +61,7 @@ A `.jar` file packages:
 * resources
 * metadata
 
-into one distributable file.
+Into one distributable file.
 
 Similar to:
 
@@ -202,7 +202,7 @@ Build:
 gradle build
 ```
 
-or:
+Or:
 
 ```bash id="k11lj5"
 ./gradlew build
@@ -239,7 +239,7 @@ java -jar app.jar
 mvn spring-boot:repackage
 ```
 
-or:
+Or:
 
 ```bash id="n18pzt"
 gradle bootJar
@@ -249,7 +249,7 @@ gradle bootJar
 
 # 9️⃣ WAR Files (Web Applications)
 
-WAR = Web Archive
+## WAR = Web Archive
 
 Used for:
 

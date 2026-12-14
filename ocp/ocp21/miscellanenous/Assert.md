@@ -1,6 +1,7 @@
 Q: what is assert in java? why we need assert in java? and how to use it?
 
 ---
+
 ***answered by chatgpt***
 
 `assert` in Java is a very interesting feature because it sits between **debugging**, **testing**, and **program correctness**. Many Java developers rarely use it today, but understanding it is important for interviews and for writing robust code.
@@ -123,7 +124,7 @@ If:
 x = -1;
 ```
 
-then:
+Then:
 
 ```
 Exception in thread "main"
@@ -202,7 +203,7 @@ Use:
 java -ea MyProgram
 ```
 
-or:
+Or:
 
 ```bash
 java -enableassertions MyProgram
@@ -234,7 +235,7 @@ If assertions are disabled:
 user.login();
 ```
 
-can still throw:
+Can still throw:
 
 ```
 NullPointerException
@@ -301,7 +302,7 @@ if (b == 0) {
 }
 ```
 
-is usually better.
+Is usually better.
 
 ---
 
@@ -436,7 +437,7 @@ Validation:
 private String name;
 ```
 
-is preferred.
+Is preferred.
 
 ---
 
@@ -460,7 +461,7 @@ When disabled:
 FileInputStream(file);
 ```
 
-still executes.
+Still executes.
 
 Therefore:
 

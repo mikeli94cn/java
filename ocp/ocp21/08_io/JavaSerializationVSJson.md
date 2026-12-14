@@ -133,7 +133,7 @@ InvalidClassException
 * Missing fields → ignored
 * Extra fields → ignored
 
-👉 Much more **backward/forward compatible**
+## 👉 Much more **backward/forward compatible**
 
 ---
 
@@ -190,7 +190,7 @@ private String name;
 private LocalDate date;
 ```
 
-👉 Java serialization has **very limited flexibility**
+## 👉 Java serialization has **very limited flexibility**
 
 ---
 
@@ -221,7 +221,7 @@ private LocalDate date;
 * REST APIs → JSON everywhere
 * Frontend ↔ Backend → JSON
 
-👉 Java serialization is rarely used externally today
+## 👉 Java serialization is rarely used externally today
 
 ---
 
@@ -239,16 +239,19 @@ oos.writeObject(person);
 mapper.writeValue(new File("person.json"), person);
 ```
 
-👉 JSON is simpler and more flexible
+## 👉 JSON is simpler and more flexible
 
 ---
 
 # 12. **When NOT to Use Java Serialization**
 
-❌ Public APIs
-❌ Microservices
-❌ Long-term storage
-❌ Untrusted data
+## ❌ Public APIs
+
+## ❌ Microservices
+
+## ❌ Long-term storage
+
+## ❌ Untrusted data
 
 ---
 
@@ -272,7 +275,7 @@ mapper.writeValue(new File("person.json"), person);
 
 # ✅ Final Recommendation
 
-👉 **Use JSON (Jackson) in 95% of cases**
+## 👉 **Use JSON (Jackson) in 95% of cases**
 
 👉 Use Java serialization only for:
 

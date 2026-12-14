@@ -89,7 +89,7 @@ file.getBytes();
 file.getSize();
 ```
 
-👉 Represents uploaded file
+## 👉 Represents uploaded file
 
 ---
 
@@ -159,7 +159,7 @@ public ResponseEntity<Resource> downloadStream(@PathVariable String filename) th
 /uploads/file.txt
 ```
 
-👉 Simple, good for small apps
+## 👉 Simple, good for small apps
 
 ---
 
@@ -168,7 +168,7 @@ public ResponseEntity<Resource> downloadStream(@PathVariable String filename) th
 * AWS S3
 * Google Cloud Storage
 
-👉 Common in production
+## 👉 Common in production
 
 ---
 
@@ -224,7 +224,7 @@ if (!file.getContentType().equals("image/png")) {
 
 ## 5.3 File Size Limits
 
-Use configuration (already shown)
+## Use configuration (already shown)
 
 ---
 
@@ -383,4 +383,4 @@ If you want, I can go deeper into:
 * Chunked upload (large files like videos)
 * Resume download support (HTTP Range)
 
-Just tell me 👍
+## Just tell me 👍

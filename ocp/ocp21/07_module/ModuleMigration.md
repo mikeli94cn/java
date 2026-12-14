@@ -70,7 +70,8 @@ javac -d out src/*.java
 ```
 
 `-d out`
-means:
+
+Means:
 
 ```text id="kwt1f9"
 place compiled classes into output directory
@@ -342,7 +343,7 @@ You have:
 old third-party jar
 ```
 
-without:
+Without:
 
 ```text id="jlwm6n"
 module-info.java
@@ -384,7 +385,7 @@ Or explicit:
 Automatic-Module-Name
 ```
 
-in MANIFEST.MF.
+In MANIFEST.MF.
 
 ---
 
@@ -497,11 +498,15 @@ minimal Java runtime
 
 # 2️⃣4️⃣ Benefits of jlink
 
-✅ Smaller distribution
-✅ Faster startup
-✅ Better containers
-✅ Better security
-✅ Only needed modules included
+## ✅ Smaller distribution
+
+## ✅ Faster startup
+
+## ✅ Better containers
+
+## ✅ Better security
+
+## ✅ Only needed modules included
 
 ---
 
@@ -664,12 +669,17 @@ Explicit module boundaries
 
 Know these VERY well:
 
-✅ classpath vs module-path
-✅ unnamed vs automatic modules
-✅ module-info.java
-✅ jlink runtime images
-✅ modular jar creation
-✅ migration strategy
+## ✅ classpath vs module-path
+
+## ✅ unnamed vs automatic modules
+
+## ✅ module-info.java
+
+## ✅ jlink runtime images
+
+## ✅ modular jar creation
+
+## ✅ migration strategy
 
 ---
 

@@ -1,4 +1,5 @@
-exam topic spread
+# Exam topic spread
+
 - OOP concepts (mainly)(22 topics)
 - functional api (second mainly) (13 topics)
 
@@ -20,7 +21,8 @@ exam topic spread
   * reetranlock
   * how to generate 1000 random char
 
-my experience:
+My experience:
+
 1. mostly single choice, seldom multi choice.(40 single topics, 10 multi topics)
 2. ocp21 difficulty is down
 3. list,map,set these data structure and exceptions should be used.

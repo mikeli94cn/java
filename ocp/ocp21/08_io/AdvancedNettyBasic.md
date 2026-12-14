@@ -65,7 +65,7 @@ Selector (NIO)
   * Listens for I/O events
   * Executes tasks
 
-👉 Each `Channel` is assigned to **one EventLoop**
+## 👉 Each `Channel` is assigned to **one EventLoop**
 
 ---
 
@@ -75,8 +75,9 @@ Selector (NIO)
 1 EventLoop = 1 Thread = Many Channels
 ```
 
-✔ No thread switching per request
-✔ No synchronization needed (thread-safe by design)
+## ✔ No thread switching per request
+
+## ✔ No synchronization needed (thread-safe by design)
 
 ---
 
@@ -332,7 +333,7 @@ Used by:
 
 # ✅ Final Insight
 
-👉 Netty = **NIO + Event Loop + Pipeline + Thread Model**
+## 👉 Netty = **NIO + Event Loop + Pipeline + Thread Model**
 
 It transforms low-level NIO into a **developer-friendly, high-performance framework**.
 

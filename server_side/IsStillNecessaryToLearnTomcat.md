@@ -1,4 +1,4 @@
-Yes, **Tomcat is still worth learning**, but just like Servlets, you don't need to become a Tomcat administrator or expert.
+**Tomcat is still worth learning**, but just like Servlets, you don't need to become a Tomcat administrator or expert.
 
 The key idea is:
 
@@ -162,7 +162,7 @@ Then:
 java -jar myapp.jar
 ```
 
-starts everything.
+Starts everything.
 
 You might see:
 
@@ -170,7 +170,7 @@ You might see:
 Tomcat started on port 8080
 ```
 
-during startup.
+During startup.
 
 So you're still using Tomcat—you just don't have to manage it manually.
 
@@ -264,7 +264,7 @@ You probably don't need to spend significant time learning:
 * advanced clustering
 * detailed deployment administration
 
-unless your job specifically requires it.
+Unless your job specifically requires it.
 
 ---
 

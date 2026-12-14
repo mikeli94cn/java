@@ -130,7 +130,7 @@ For example:
 <h1>Hello ${name}</h1>
 ```
 
-is eventually translated into Java code that generates HTML.
+Is eventually translated into Java code that generates HTML.
 
 This is why JSP and Servlets are so closely related.
 
@@ -167,7 +167,7 @@ It mixes:
 HTML + Java
 ```
 
-directly in the same file.
+Directly in the same file.
 
 This worked, but it quickly became difficult to maintain.
 
@@ -179,7 +179,7 @@ Instead, you might use:
 <h1>Hello ${name}</h1>
 ```
 
-with **Expression Language (EL)** and JSTL/tag libraries.
+With **Expression Language (EL)** and JSTL/tag libraries.
 
 ---
 
@@ -247,7 +247,7 @@ JSON
 React / Angular / Vue / mobile app
 ```
 
-rather than:
+Rather than:
 
 ```text
 Spring MVC

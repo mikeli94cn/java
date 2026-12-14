@@ -1,31 +1,35 @@
-The jdeps (Java Dependency Analysis Tool) is an essential command-line utility for migrating legacy projects to the module system. 
+The jdeps (Java Dependency Analysis Tool) is an essential command-line utility for migrating legacy projects to the module system.
 
 It statically analyzes your bytecode to identify dependencies on other libraries and JDK-internal APIs.
+
 ## 1. Analyzing Dependencies
+
 Before generating a module descriptor, use jdeps to see what your project actually depends on.
 
-* Summary View: Use -s or --summary to get a high-level view of which modules or JARs your code uses.
-* Dependency List: Use --list-deps to see a specific list of module dependencies and any references to [internal JDK APIs](https://docs.oracle.com/en/java/javase/24/migrate/preparing-migration.html?embed=1).
+* **Summary View:** Use -s or --summary to get a high-level view of which modules or JARs your code uses.
+* **Dependency List:** Use --list-deps to see a specific list of module dependencies and any references to [internal JDK APIs](https://docs.oracle.com/en/java/javase/24/migrate/preparing-migration.html?embed=1).
 ```bash
 # Basic summary analysis
 jdeps -s my-legacy-app.jar
 # List all module dependencies
 jdeps --list-deps my-legacy-app.jar
 ```
-## 2. Generating module-info.java 
-You can use jdeps to create a first draft of your module descriptor based on its static analysis. 
+## 2. Generating module-info.java
 
-* --generate-module-info <dir>: Generates module-info.java files for the specified JARs and places them in the target directory.
-* Requirements: All direct dependencies of the JAR must be present on the [module path](https://docs.oracle.com/en/java/javase/12/docs/specs/man/jdeps.html) during this process, or the generation will fail. 
+You can use jdeps to create a first draft of your module descriptor based on its static analysis.
+
+* **--generate-module-info <dir>:** Generates module-info.java files for the specified JARs and places them in the target directory.
+* **Requirements:** All direct dependencies of the JAR must be present on the [module path](https://docs.oracle.com/en/java/javase/12/docs/specs/man/jdeps.html) during this process, or the generation will fail.
 ```bash
 # Generate module descriptors into an 'out' directory
 jdeps --module-path lib --generate-module-info out my-legacy-app.jar
 ```
 ## 3. Injecting the Module Info
-After generating the module-info.java, you often need to compile it and "inject" it back into your legacy JAR to make it a fully modular JAR. 
 
-   1. Compile: Use javac with the --patch-module flag to compile the new module-info.java against your existing JAR.
-   2. Update JAR: Use the jar uf command to add the compiled .class file to your archive.
+After generating the module-info.java, you often need to compile it and "inject" it back into your legacy JAR to make it a fully modular JAR.
+
+1. **Compile:** Use javac with the --patch-module flag to compile the new module-info.java against your existing JAR.
+2. **Update JAR:** Use the jar uf command to add the compiled .class file to your archive.
 
 ## Summary of common jdeps options
 

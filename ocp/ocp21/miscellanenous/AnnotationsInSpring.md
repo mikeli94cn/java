@@ -121,7 +121,7 @@ public @interface MyAnnotation {}
 | CLASS   | kept in bytecode         |
 | RUNTIME | available via reflection |
 
-👉 Most frameworks use **RUNTIME**
+## 👉 Most frameworks use **RUNTIME**
 
 ---
 
@@ -256,7 +256,7 @@ public String toString() {
 }
 ```
 
-👉 The compiler processes `@Override`
+## 👉 The compiler processes `@Override`
 
 ---
 
@@ -276,7 +276,7 @@ Use annotations like:
 @Entity
 ```
 
-👉 These are just **custom annotations + reflection**
+## 👉 These are just **custom annotations + reflection**
 
 ---
 
@@ -332,13 +332,13 @@ public class Validator {
 
 ### ✅ Use `RUNTIME` only if needed
 
-Reflection has cost
+## Reflection has cost
 
 ---
 
 ### ✅ Keep annotations simple
 
-Avoid complex logic inside them
+## Avoid complex logic inside them
 
 ---
 
@@ -353,7 +353,7 @@ Avoid complex logic inside them
 
 ### ✅ Combine with frameworks
 
-Don’t reinvent what Spring already provides
+## Don’t reinvent what Spring already provides
 
 ---
 
@@ -372,7 +372,7 @@ Don’t reinvent what Spring already provides
 
 ### ❓ Do annotations execute code?
 
-❌ No — they only provide metadata
+## ❌ No — they only provide metadata
 
 ---
 
@@ -407,4 +407,4 @@ If you want next level, I can show:
 * Build a mini dependency injection framework using annotations
 * Annotation processing (APT) at compile time
 
-Just tell me 👍
+## Just tell me 👍

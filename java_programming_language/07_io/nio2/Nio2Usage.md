@@ -23,18 +23,18 @@ public class FileCheckExample {
 ```
 ## 💡 Pro-Tips for File Checking:
 
-* The Opposite Check: If you want to explicitly check if a file is missing, use Files.notExists(path).
-* Symlinks/Permissions: In rare cases, Files.exists() might return false if the file is there but your Java application lacks permission to see it. If absolute certainty is required regarding permissions, you can use Files.isReadable(path).
-
-Would you like to see how to automatically create the file if it is missing, or are you ready to jump into the copying, moving, and deleting commands we discussed earlier?
+* **The Opposite Check:** If you want to explicitly check if a file is missing, use Files.notExists(path).
+* **Symlinks/Permissions:** In rare cases, Files.exists() might return false if the file is there but your Java application lacks permission to see it. If absolute certainty is required regarding permissions, you can use Files.isReadable(path).
 
 # copying, moving, and deleting files using java.nio.file package
+
 Here are the code demos for copying, moving, and deleting files using the recommended java.nio.file package.
 
 All of these operations rely on the static utilities found in the Files class.
 
 ## 1. Copying a File
-To copy a file, use Files.copy(). By default, if the target file already exists, Java will throw an exception. To overwrite it, use StandardCopyOption.REPLACE_EXISTING.
+
+To copy a file, use Files.copy(). By default, if the target file already exists, Java will throw an exception. To overwrite it, use StandardCopyOption. REPLACE_EXISTING.
 ```java
 import java.io.IOException;
 import java.nio.file.Files;
@@ -58,6 +58,7 @@ public class CopyFileDemo {
 ```
 
 ## 2. Moving / Renaming a File
+
 To move a file (or rename it), use Files.move(). Like copying, you should pass REPLACE_EXISTING if you want to overwrite a destination file. You can also pass ATOMIC_MOVE to ensure the operation completes safely without interruption.
 ```java
 import java.io.IOException;
@@ -85,6 +86,7 @@ public class MoveFileDemo {
 ```
 
 ## 3. Deleting a File
+
 For deletion, you have two main choices:
 
 * Files.delete(path): Throws an exception if the file doesn't exist.
@@ -114,9 +116,9 @@ public class DeleteFileDemo {
     }
 }
 ```
-Would you like to explore how to delete or copy an entire folder structure (directories with contents), which requires walking the file tree, or are you ready to test these snippets in your project?
 
 # how to count how many lines in a file
+
 The most efficient way to count the lines in a file using java.nio.file is to combine Files.lines() with the stream's built-in .count() method.
 
 Because Files.lines() reads the file lazily line-by-line, this approach works perfectly for both small and massive files without consuming too much memory.
@@ -147,7 +149,5 @@ public class LineCountExample {
 }
 ```
 ## 💡 Performance Note
+
 The .count() operation is optimized in Java. It avoids loading the actual text content of the lines into memory string-by-string; instead, it rapidly scans for newline characters (\n or \r\n), making it incredibly fast.
-
-Do you need to filter out empty lines or comment lines while counting, or would you like to know how to count specific words or characters instead?
-

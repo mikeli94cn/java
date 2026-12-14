@@ -287,9 +287,9 @@ Here is a comparison:
 | Java 21 | 2023 | Yes | **Recommended for learning Spring Boot** |
 | Java 25 | 2025 | Yes | New projects using newer Java features |
 
-Ubuntu 24.04 supports OpenJDK 17, 21, and 25 through its package repositories. [Ubuntu Documentation](https://documentation.ubuntu.com/ubuntu-for-developers/reference/availability/java/?utm_source=chatgpt.com)
+Ubuntu 24.04 supports OpenJDK 17, 21, and 25 through its package repositories. [Ubuntu Documentation](https://documentation.ubuntu.com/ubuntu-for-developers/reference/availability/java/)
 
-For additional information, see the [official Ubuntu OpenJDK package listings](https://packages.ubuntu.com/openjdk-21-jdk?utm_source=chatgpt.com).
+For additional information, see the [official Ubuntu OpenJDK package listings](https://packages.ubuntu.com/openjdk-21-jdk).
 
 ### My recommendation for your Java backend development
 

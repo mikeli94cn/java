@@ -32,6 +32,7 @@ Your Code → SLF4J → Logback → Console/File/Other outputs
 ```
 
 👉 Key idea:
+
 You **code against SLF4J**, not Logback directly.
 
 ---
@@ -130,7 +131,7 @@ try {
 
 # 8. Logback Configuration (logback.xml)
 
-Create file: `src/main/resources/logback.xml`
+## Create file: `src/main/resources/logback.xml`
 
 ---
 
@@ -322,4 +323,4 @@ Next useful topics:
 * Structured logging (JSON logs for ELK stack)
 * How Spring Boot auto-configures logging
 
-Just tell me 👍
+## Just tell me 👍

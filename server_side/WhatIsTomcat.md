@@ -221,7 +221,7 @@ With Spring Boot, you can usually do:
 java -jar myapp.jar
 ```
 
-and your application starts its own embedded Tomcat.
+And your application starts its own embedded Tomcat.
 
 For example:
 
@@ -242,7 +242,7 @@ You may see:
 Tomcat started on port 8080
 ```
 
-when starting a Spring Boot application.
+When starting a Spring Boot application.
 
 That means your Spring Boot application has started an embedded Tomcat server.
 
@@ -304,7 +304,7 @@ Spring Boot
 Your application
 ```
 
-is perfectly normal.
+Is perfectly normal.
 
 ---
 

@@ -25,7 +25,7 @@ class User {
 }
 ```
 
-and your database has:
+And your database has:
 
 ```text
 users
@@ -198,7 +198,7 @@ You work with:
 User
 ```
 
-instead of directly working with:
+Instead of directly working with:
 
 ```text
 Connection
@@ -301,7 +301,7 @@ So remember:
 Spring Data JPA ≠ Hibernate
 ```
 
-and:
+And:
 
 ```text
 Spring Data JPA
@@ -485,7 +485,7 @@ User
 Order
 ```
 
-can correspond to:
+Can correspond to:
 
 ```text
 users
@@ -664,7 +664,7 @@ Understanding Hibernate means understanding not only:
 
 > "How can Hibernate generate SQL for me?"
 
-but also:
+But also:
 
 > **"What SQL is Hibernate actually generating?"**
 

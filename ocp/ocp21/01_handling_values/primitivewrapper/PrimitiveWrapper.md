@@ -228,7 +228,7 @@ The **`Math`** class in Java provides a wide variety of mathematical functions a
 | `Math.sqrt(x)`   | Square root of x              |
 | `Math.random()`  | Random number between 0 and 1 |
 | `Math.round(x)`  | Round to nearest integer      |
-| `Math.PI`        | The constant π                |
+| `Math. PI`        | The constant π                |
 
 ---
 

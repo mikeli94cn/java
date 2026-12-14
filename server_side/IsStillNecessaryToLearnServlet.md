@@ -1,4 +1,4 @@
-Yes — but **you don't need to learn Servlets deeply before learning Spring**.
+But **you don't need to learn Servlets deeply before learning Spring**.
 
 For a modern Java backend developer, I would recommend learning **Servlet concepts, not becoming a Servlet programmer**.
 
@@ -35,7 +35,7 @@ class UserController {
 }
 ```
 
-you don't normally write:
+You don't normally write:
 
 ```java
 class UserServlet extends HttpServlet {

@@ -128,7 +128,7 @@ public class User {
 }
 ```
 
-👉 Never expose sensitive data
+## 👉 Never expose sensitive data
 
 ---
 
@@ -435,7 +435,7 @@ class OrderResponse {
 
 ### ❓ What handles serialization in Spring Boot?
 
-👉 Jackson via `HttpMessageConverter`
+## 👉 Jackson via `HttpMessageConverter`
 
 ---
 
@@ -496,4 +496,4 @@ I can show you:
 * Building a full REST API with proper DTO mapping (MapStruct)
 * JSON vs Protobuf vs Avro (system design level)
 
-Just tell me 👍
+## Just tell me 👍

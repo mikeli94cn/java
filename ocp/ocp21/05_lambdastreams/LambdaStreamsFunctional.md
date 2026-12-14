@@ -28,6 +28,7 @@ interface MyFunction {
 * It enforces only one abstract method.
 
 👉 Why important?
+
 Because **lambda expressions can only be used with functional interfaces**.
 
 ---
@@ -437,4 +438,4 @@ If you want, I can go further into:
 * Performance & memory model
 * How this is used inside Spring (very relevant to your earlier question)
 
-Just tell me 👍
+## Just tell me 👍

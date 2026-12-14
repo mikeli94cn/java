@@ -1,7 +1,9 @@
-Since Java 9, the Java Platform Module System (JPMS) changed how we pack and deploy code. 
+Since Java 9, the Java Platform Module System (JPMS) changed how we pack and deploy code.
 
 It moves away from the "global classpath" to a structured system of modules defined by a module-info.java file.
+
 ## 1. Defining a Module
+
 A module is a collection of packages and resources. To turn a project into a module, you place a module-info.java file in the root source directory.
 ```java
 module com.myapp.display {
@@ -9,6 +11,7 @@ module com.myapp.display {
 }
 ```
 ## 2. Controlling Visibility (Exposing Content)
+
 By default, everything in a module is private to that module, even if the classes are public.
 
 * exports: Allows other modules to use the public types in a specific package at compile-time and runtime.
@@ -20,6 +23,7 @@ module com.myapp.display {
 }
 ```
 ## 3. Declaring Dependencies
+
 You must explicitly state which other modules your code needs.
 
 * requires: Specifies a dependency on another module.
@@ -32,9 +36,10 @@ module com.myapp.main {
 }
 ```
 ## 4. Services: Providers and Consumers
+
 Modules allow for a Service Provider Interface (SPI) pattern, which decouples the interface from the implementation.
 
-* Service Interface: A common interface (e.g., MessageService).
+* **Service Interface:** A common interface (e.g., MessageService).
 * provides...with: The module containing the implementation declares it provides the service.
 * uses: The consuming module declares it will look for implementations of that service.
 
@@ -53,9 +58,11 @@ module com.myapp.main {
 }
 ```
 At runtime, the consumer uses ServiceLoader.load(MessageService.class) to find all available implementations.
+
 ## 5. Packing and Deploying
+
 Once modularized, you can use specialized tools for deployment:
 
 * jar: Create "Modular JARs" which include the module-info.class.
 * jlink: A powerful tool that creates a custom runtime image. It strips away unused parts of the JDK, leaving only the modules your app needs. This can reduce a 200MB+ JRE down to a ~40MB standalone folder.
-* jpackage: Packages the jlink output into a native installer (.exe, .dmg, .deb). [32, 33, 34, 35, 36] 
+* jpackage: Packages the jlink output into a native installer (.exe.dmg.deb).

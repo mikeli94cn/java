@@ -116,7 +116,7 @@ You can treat each question as:
 79. What is the difference between `List<Object>` and `List<?>`?
 80. What does `? extends T` mean?
 81. What does `? super T` mean?
-82. Explain PECS: Producer Extends, Consumer Super.
+82. **Explain PECS:** Producer Extends, Consumer Super.
 83. Can you create `new T()` inside a generic class?
 84. Can primitive types be used as generic type arguments?
 85. What are bounded type parameters?

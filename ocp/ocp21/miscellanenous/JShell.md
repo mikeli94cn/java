@@ -54,13 +54,11 @@ Output:
 Hello
 ```
 
-No:
-
 * class
 * main method
 * compilation step
 
-required.
+Required.
 
 ---
 
@@ -354,7 +352,7 @@ Add classpath:
 jshell --class-path mylib.jar
 ```
 
-or inside JShell:
+Or inside JShell:
 
 ```bash id="4jlwm3"
 /env -class-path mylib.jar
@@ -401,7 +399,7 @@ JShell stores:
 * methods
 * classes
 
-as:
+As:
 
 ```text id="8jlwm0"
 snippets
@@ -464,12 +462,17 @@ Useful for quick debugging.
 
 JShell is excellent for:
 
-✅ Learning Java
-✅ Testing APIs
-✅ Trying Stream operations
-✅ Exploring collections
-✅ Debugging small logic
-✅ Experimenting with new JDK features
+## ✅ Learning Java
+
+## ✅ Testing APIs
+
+## ✅ Trying Stream operations
+
+## ✅ Exploring collections
+
+## ✅ Debugging small logic
+
+## ✅ Experimenting with new JDK features
 
 ---
 
@@ -588,7 +591,7 @@ Think of JShell as:
 interactive Java playground
 ```
 
-instead of:
+Instead of:
 
 ```text id="6jlwm6"
 full compile-run-build cycle
@@ -600,12 +603,18 @@ full compile-run-build cycle
 
 Try these in JShell:
 
-✅ Collections
-✅ Streams
-✅ Lambdas
-✅ Records
-✅ Pattern matching
-✅ Virtual threads
-✅ Date/Time API
+## ✅ Collections
+
+## ✅ Streams
+
+## ✅ Lambdas
+
+## ✅ Records
+
+## ✅ Pattern matching
+
+## ✅ Virtual threads
+
+## ✅ Date/Time API
 
 You’ll learn Java MUCH faster interactively.

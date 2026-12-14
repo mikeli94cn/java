@@ -223,7 +223,7 @@ But:
 void method(List<? extends Number> list)
 ```
 
-✅ Accepts all subclasses
+## ✅ Accepts all subclasses
 
 ---
 
@@ -281,7 +281,7 @@ new T(); // ERROR
 T[] arr = new T[10]; // ❌ not allowed
 ```
 
-👉 Because arrays + generics = unsafe
+## 👉 Because arrays + generics = unsafe
 
 ---
 
@@ -402,4 +402,4 @@ I can go deeper into:
 * Advanced bounds (`<T extends Comparable<T>>`)
 * How generics are used in Streams API
 
-Just tell me 👍
+## Just tell me 👍

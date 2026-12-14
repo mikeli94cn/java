@@ -1,7 +1,7 @@
 Here is a comprehensive, scannable cheatsheet for [IntelliJ IDEA](https://www.jetbrains.com/idea/) featuring the most essential shortcuts for both Windows/Linux and macOS.
 
-
 ## 🔍 Search & Navigation
+
 Find files, classes, symbols, or actions across your entire project instantly.
 
 | Action | Windows / Linux | macOS |
@@ -14,8 +14,8 @@ Find files, classes, symbols, or actions across your entire project instantly.
 | Go to Declaration / Definition | Ctrl + B (or Ctrl + Click) | ⌘ + B (or ⌘ + Click) |
 | Recent Files | Ctrl + E | ⌘ + E |
 
-
 ## ✍️ Editing & Code Generation
+
 Write, format, and manipulate blocks of code quickly.
 
 | Action | Windows / Linux | macOS |
@@ -29,8 +29,8 @@ Write, format, and manipulate blocks of code quickly.
 | Comment / Uncomment Line | Ctrl + / | ⌘ + / |
 | Extend / Shrink Selection | Ctrl + W / Ctrl + Shift + W | ⌥ + Up / ⌥ + Down |
 
-
 ## 🛠️ Refactoring
+
 Safely modify structural code elements without breaking references.
 
 | Action | Windows / Linux | macOS |
@@ -41,8 +41,8 @@ Safely modify structural code elements without breaking references.
 | Extract Constant | Ctrl + Alt + C | ⌘ + ⌥ + C |
 | Inline Variable / Method | Ctrl + Alt + N | ⌘ + ⌥ + N |
 
-
 ## 🚀 Running & Debugging
+
 Execute your application and diagnose errors line by line.
 
 | Action | Windows / Linux | macOS |
@@ -55,23 +55,20 @@ Execute your application and diagnose errors line by line.
 | Step Into (Enter method) | F7 | F7 |
 | Resume Program (Next breakpoint) | F9 | ⌥ + ⌘ + R |
 
-
 ## 🪟 Windows & Tool Panels
+
 Jump between terminal, version control, and navigation sidebars.
 
-
-* Project Tool Window: Alt + 1 (Windows/Linux) | ⌘ + 1 (macOS)
-* Commit / Git Panel: Alt + 0 (Windows/Linux) | ⌘ + 0 (macOS)
-* Terminal: Alt + F12 (Windows/Linux) | ⌥ + F12 (macOS)
-* Hide All Windows (Max Editor): Ctrl + Shift + F12 (Windows/Linux) | ⌘ + ⇧ + F12 (macOS)
-  
-
-Would you like a printable PDF copy of these shortcuts, or are you looking for shortcuts tailored to a specific framework like Spring Boot or language like Java/Kotlin?
+* **Project Tool Window:** Alt + 1 (Windows/Linux) | ⌘ + 1 (macOS)
+* **Commit / Git Panel:** Alt + 0 (Windows/Linux) | ⌘ + 0 (macOS)
+* **Terminal:** Alt + F12 (Windows/Linux) | ⌥ + F12 (macOS)
+* **Hide All Windows (Max Editor):** Ctrl + Shift + F12 (Windows/Linux) | ⌘ + ⇧ + F12 (macOS)
 
 ---
+
 # How to Install IntelliJ IDEA on Ubuntu
 
-**IntelliJ IDEA** is a powerful Java IDE developed by [JetBrains](https://www.jetbrains.com?utm_source=chatgpt.com). It is particularly popular for Java, Spring Boot, Hibernate, Maven, and enterprise backend development.
+**IntelliJ IDEA** is a powerful Java IDE developed by [JetBrains](https://www.jetbrains.com). It is particularly popular for Java, Spring Boot, Hibernate, Maven, and enterprise backend development.
 
 Since you are setting up Ubuntu for Java backend development, I strongly recommend IntelliJ IDEA as your primary Java IDE.
 
@@ -92,7 +89,7 @@ For your learning purposes, start with the **free edition**. You can upgrade to 
 
 Official website:
 
-[IntelliJ IDEA Downloads](https://www.jetbrains.com/idea/download/?utm_source=chatgpt.com)
+[IntelliJ IDEA Downloads](https://www.jetbrains.com/idea/download/)
 
 ---
 
@@ -101,6 +98,7 @@ Official website:
 JetBrains Toolbox is an application manager for JetBrains IDEs.
 
 It allows you to:
+
 - Install IntelliJ IDEA.
 - Update IntelliJ IDEA.
 - Manage multiple IDE versions.
@@ -111,7 +109,7 @@ It allows you to:
 
 Visit:
 
-[JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/?utm_source=chatgpt.com)
+[JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
 
 Download the Linux version.
 
@@ -182,7 +180,7 @@ The Toolbox installation directory will typically be:
 ~/.local/share/JetBrains/Toolbox/
 ```
 
-Toolbox also creates an application launcher in Ubuntu's application menu. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html?utm_source=chatgpt.com)
+Toolbox also creates an application launcher in Ubuntu's application menu. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html)
 
 ---
 
@@ -204,7 +202,7 @@ intellij-idea
 
 This installs the unified IntelliJ IDEA product.
 
-**Note:** JetBrains mentions that Snap installations can sometimes have performance and file-management issues. I therefore prefer Toolbox. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html?utm_source=chatgpt.com)
+**Note:** JetBrains mentions that Snap installations can sometimes have performance and file-management issues. I therefore prefer Toolbox. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html)
 
 ---
 
@@ -216,7 +214,7 @@ You can also install IntelliJ IDEA directly from its official Linux archive.
 
 Visit:
 
-[IntelliJ IDEA Linux Download](https://www.jetbrains.com/idea/download/?os=linux&utm_source=chatgpt.com)
+[IntelliJ IDEA Linux Download](https://www.jetbrains.com/idea/download/?os=linux)
 
 Download the `.tar.gz` archive matching your CPU architecture.
 
@@ -250,7 +248,7 @@ Then launch:
 /opt/idea-*/bin/idea.sh
 ```
 
-This is a manual installation method. Do not extract a new version over an existing installation. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html?utm_source=chatgpt.com)
+This is a manual installation method. Do not extract a new version over an existing installation. [JetBrains](https://www.jetbrains.com/help/idea/installation-guide.html)
 
 ---
 
@@ -319,7 +317,7 @@ For your Java backend development, I recommend exploring these tools:
 | Lombok | Reduce Java boilerplate |
 | SonarQube for IDE | Code quality analysis |
 
-Some advanced functionality, including advanced Spring and database tooling, requires an IntelliJ IDEA Ultimate subscription. [JetBrains](https://www.jetbrains.com/idea/download/?os=linux\&utm_source=chatgpt.com)
+Some advanced functionality, including advanced Spring and database tooling, requires an IntelliJ IDEA Ultimate subscription. [JetBrains](https://www.jetbrains.com/idea/download/?os=linux\)
 
 ---
 
@@ -365,5 +363,3 @@ Ubuntu
 **My final suggestion:** Install IntelliJ IDEA through JetBrains Toolbox rather than Snap. It gives you a convenient way to manage IntelliJ IDEA and other JetBrains development tools.
 
 You can use the free IntelliJ IDEA functionality for core Java development and decide later whether you need Ultimate for advanced Spring Boot development.
-
-

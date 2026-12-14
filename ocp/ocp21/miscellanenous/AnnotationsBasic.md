@@ -156,7 +156,7 @@ void oldMethod() {}
 
 ### ✅ Purpose
 
-Tells compiler to **ignore specific warnings**
+## Tells compiler to **ignore specific warnings**
 
 ---
 
@@ -201,7 +201,7 @@ Use carefully:
 
 ### ✅ Purpose
 
-Suppresses warnings for **unsafe varargs usage with generics**
+## Suppresses warnings for **unsafe varargs usage with generics**
 
 ---
 
@@ -316,7 +316,7 @@ class Demo {
 
 ### ❓ Why use `@Override`?
 
-→ Prevent subtle bugs (method signature mismatch)
+## → Prevent subtle bugs (method signature mismatch)
 
 ---
 
@@ -329,7 +329,7 @@ class Demo {
 
 ### ❓ Can `@FunctionalInterface` have default methods?
 
-✅ Yes
+## ✅ Yes
 
 ```java
 @FunctionalInterface
@@ -348,4 +348,4 @@ If you want, I can go further into:
 * Annotation processing
 * How annotations work internally (reflection & bytecode)
 
-Just tell me 👍
+## Just tell me 👍

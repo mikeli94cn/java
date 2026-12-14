@@ -1,4 +1,5 @@
 /*
+
 Static factory methods are an important design technique in Java. They are often used instead of constructors to create objects in a more flexible and expressive way.
 
 ---
